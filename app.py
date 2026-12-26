@@ -48,12 +48,12 @@ required_columns = [
 
 st.subheader("Step 1: Download CSV Template")
 
-with open("input_template.csv", "rb") as file:
-    template = file.read()
+# Generate an empty CSV template using the required input columns
+template = pd.DataFrame(columns=required_columns)
 
 st.download_button(
     label="📥 Download CSV Template",
-    data=template,
+    data=template.to_csv(index=False),
     file_name="credit_card_input_template.csv",
     mime="text/csv"
 )
