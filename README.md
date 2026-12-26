@@ -4,15 +4,14 @@
 
 This project focuses on analysing and predicting credit card payment defaults using machine learning.
 
-The project uses the **Default of Credit Card Clients** dataset from the UCI Machine Learning Repository. Exploratory Data Analysis (EDA) is performed to investigate the relationship between customer characteristics, historical repayment behaviour, credit limits and credit card default.
+The project uses the **Default of Credit Card Clients** dataset from the UCI Machine Learning Repository. Exploratory Data Analysis (EDA) is performed to investigate the relationship between customer characteristics, and credit limits and credit card default.
 
 A Logistic Regression classification model is developed to predict whether a customer is likely to default on their credit card payment. The trained model is integrated into an interactive Streamlit web application that allows users to upload customer data and obtain predictions.
 
 ## 2. Project Objectives
 
 1. To explore whether customer characteristics (SEX, EDUCATION, MARRIAGE and AGE) are associated with credit card default.
-2. To investigate how customers' historical repayment behaviour influences their likelihood of credit card default.
-3. To determine the relationship between customers' credit limits and credit card default.
+2. To determine the relationship between customers' credit limits and credit card default.
 
 ## 3. Dataset
 
@@ -56,10 +55,9 @@ The original dataset is retained in the `dataset` folder alongside the cleaned d
 
 ## 5. Exploratory Data Analysis
 
-Exploratory Data Analysis was conducted to investigate the three project objectives:
+Exploratory Data Analysis was conducted to investigate the two project objectives:
 
 - Customer characteristics and credit card default.
-- Historical repayment behaviour and credit card default.
 - Credit limits and credit card default.
 
 Statistical summaries and visualisations were used to examine differences in default rates and credit limits across customer groups.
@@ -121,7 +119,7 @@ The trained Logistic Regression model is integrated into a Streamlit application
 The application allows users to:
 
 - Download a CSV input template.
-- Upload customer data in CSV format.
+- Upload customer data in CSV format (test file attached).
 - Validate uploaded input data.
 - Generate predictions for multiple customers.
 - View predicted default status.
