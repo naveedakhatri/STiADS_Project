@@ -163,74 +163,16 @@ credit-card-default-prediction/
 └── dataset/
     ├── credit_card_clients.xls
     ├── credit_card_clients_cleaned.xlsx
-    └── input_template.csv
+    └── credit_card_test_customers.csv
 ```
 
-## 11. Installation and Execution
-
-### Step 1: Clone the Repository
-
-```bash
-git clone https://github.com/YOUR_USERNAME/credit-card-default-prediction.git
-```
-
-### Step 2: Navigate to the Project Directory
-
-```bash
-cd credit-card-default-prediction
-```
-
-### Step 3: Create a Virtual Environment (Optional)
-
-```bash
-python -m venv .venv
-```
-
-Activate the environment:
-
-**Windows:**
-```bash
-.venv\Scripts\activate
-```
-
-### Step 4: Install Dependencies
-
-```bash
-pip install -r requirements.txt
-```
-
-### Step 5: Run the Streamlit Application
-
-```bash
-streamlit run app.py
-```
-
-The application will open in your default web browser.
-
-### Step 6: Retrain the Model (Optional)
-
-To train the model again using the cleaned dataset:
-
-```bash
-python train_model.py
-```
-
-The newly trained model will be saved in the `models` folder.
-
-## 12. Limitations
-
-- The model is trained using historical credit card customer data from Taiwan.
-- The model's ability to identify actual defaulters is limited by its relatively low default-class recall.
-- Predictions are based on the patterns learned from the available dataset and may not generalise to other customer populations.
-- The application is developed for academic and educational purposes and should not be treated as a substitute for professional credit risk assessment.
-
-## 13. Author
+## 11. Author
 
 **Naveed Ahmed Khatri**
 
 Master of Data Science and Analytics  
 Universiti Teknikal Malaysia Melaka (UTeM)
 
-## 14. Acknowledgements
+## 12. Acknowledgements
 
 Special acknowledgement to I-Cheng Yeh and the UCI Machine Learning Repository for providing the Default of Credit Card Clients dataset.
