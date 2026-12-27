@@ -1,5 +1,11 @@
 # Credit Card Default Prediction Using Logistic Regression
 
+### Live Application
+
+Access the deployed application here:
+
+**[Credit Card Default Prediction App](https://stiads-project-naveed.streamlit.app)**
+
 ## 1. Project Overview
 
 This project focuses on analysing and predicting credit card payment defaults using machine learning.
